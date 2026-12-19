@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "ToS Risk Radar",
+  "version": "0.1.0",
+  "description": "Kullanım koşulları ve gizlilik politikalarını tarar; alıntıyla desteklenen, doğrulanmış bir risk raporu çıkarır. Hukuki tavsiye değildir.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://api.anthropic.com/*", "https://api.openai.com/*"],
+  "optional_host_permissions": ["https://*/*", "http://localhost/*", "http://127.0.0.1/*"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "ToS Risk Radar: bu sayfayı tara" },
+  "options_ui": { "page": "options.html", "open_in_tab": true },
+  "content_scripts": [
+    { "matches": ["<all_urls>"], "js": ["content.js"], "run_at": "document_idle" }
+  ]
+}

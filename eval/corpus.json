@@ -1,0 +1,33 @@
+[
+  {
+    "id": "slack-en",
+    "lang": "en",
+    "url": "https://slack.com/terms-of-service/user"
+  },
+  {
+    "id": "netflix-en",
+    "lang": "en",
+    "url": "https://help.netflix.com/legal/termsofuse"
+  },
+  {
+    "id": "dropbox-en",
+    "lang": "en",
+    "url": "https://www.dropbox.com/terms"
+  },
+  {
+    "id": "netflix-tr",
+    "lang": "tr",
+    "url": "https://help.netflix.com/tr-tr/legal/termsofuse"
+  },
+  {
+    "id": "spotify-tr",
+    "lang": "tr",
+    "url": "https://www.spotify.com/tr/legal/end-user-agreement/"
+  },
+  {
+    "id": "google-en",
+    "lang": "en",
+    "url": "https://policies.google.com/terms?hl=en",
+    "heldOut": true
+  }
+]

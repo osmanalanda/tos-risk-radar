@@ -1,0 +1,272 @@
+[
+ {
+  "doc": "slack-en",
+  "category": "liability_limitation",
+  "startsWith": "AS BETWEEN US AND CUSTOMER, YOU AGREE THAT IT IS SOLELY"
+ },
+ {
+  "doc": "slack-en",
+  "category": "liability_limitation",
+  "startsWith": "If we believe that there is a violation of the Contract"
+ },
+ {
+  "doc": "slack-en",
+  "category": "liability_limitation",
+  "startsWith": "Slack is a workplace tool intended for use by businesses"
+ },
+ {
+  "doc": "slack-en",
+  "category": "unilateral_change",
+  "startsWith": "As our business evolves, we may change these User Terms"
+ },
+ {
+  "doc": "netflix-en",
+  "category": "auto_renewal",
+  "startsWith": "2.1. Billing Cycle and Payment Terms."
+ },
+ {
+  "doc": "netflix-en",
+  "category": "no_refund",
+  "startsWith": "2.6. Cancellation."
+ },
+ {
+  "doc": "netflix-en",
+  "category": "price_change",
+  "startsWith": "2.7. Changes to the Price and Subscription Plans."
+ },
+ {
+  "doc": "netflix-en",
+  "category": "liability_limitation",
+  "startsWith": "5. Warranties and Limitations on Liability."
+ },
+ {
+  "doc": "netflix-en",
+  "category": "arbitration_class_waiver",
+  "startsWith": "6. Class Action Waiver."
+ },
+ {
+  "doc": "netflix-en",
+  "category": "jurisdiction_foreign",
+  "startsWith": "7.1. Governing Law."
+ },
+ {
+  "doc": "netflix-en",
+  "category": "broad_content_license",
+  "startsWith": "7.3. Feedback."
+ },
+ {
+  "doc": "netflix-en",
+  "category": "unilateral_change",
+  "startsWith": "7.6. Changes to these Terms and Assignment."
+ },
+ {
+  "doc": "dropbox-en",
+  "category": "auto_renewal",
+  "startsWith": "Billing. You can increase your storage space"
+ },
+ {
+  "doc": "dropbox-en",
+  "category": "no_refund",
+  "startsWith": "Cancellation. You may cancel your Paid Account at any time."
+ },
+ {
+  "doc": "dropbox-en",
+  "category": "no_refund",
+  "startsWith": "Once we suspend or terminate your access to the Services"
+ },
+ {
+  "doc": "dropbox-en",
+  "category": "price_change",
+  "startsWith": "Changes. We may change the fees in effect on renewal"
+ },
+ {
+  "doc": "dropbox-en",
+  "category": "account_termination_at_will",
+  "startsWith": "We won’t provide notice or an opportunity to export Your Stuff"
+ },
+ {
+  "doc": "dropbox-en",
+  "category": "liability_limitation",
+  "startsWith": "We strive to provide great Services, but there are certain"
+ },
+ {
+  "doc": "dropbox-en",
+  "category": "liability_limitation",
+  "startsWith": "OTHER THAN FOR THE TYPES OF LIABILITY WE CANNOT LIMIT"
+ },
+ {
+  "doc": "dropbox-en",
+  "category": "liability_limitation",
+  "startsWith": "IF YOU USE THE SERVICES FOR ANY COMMERCIAL, BUSINESS"
+ },
+ {
+  "doc": "dropbox-en",
+  "category": "jurisdiction_foreign",
+  "startsWith": "Judicial Forum for Disputes. You and Dropbox agree"
+ },
+ {
+  "doc": "dropbox-en",
+  "category": "arbitration_class_waiver",
+  "startsWith": "We Both Agree to Arbitrate."
+ },
+ {
+  "doc": "dropbox-en",
+  "category": "arbitration_class_waiver",
+  "startsWith": "NO CLASS OR REPRESENTATIVE ACTIONS."
+ },
+ {
+  "doc": "dropbox-en",
+  "category": "arbitration_class_waiver",
+  "startsWith": "IF YOU’RE A U.S. RESIDENT, YOU ALSO AGREE TO THE FOLLOWING"
+ },
+ {
+  "doc": "dropbox-en",
+  "category": "unilateral_change",
+  "startsWith": "If you don’t agree to the updates we make"
+ },
+ {
+  "doc": "netflix-tr",
+  "category": "auto_renewal",
+  "startsWith": "2.1. Faturalama Dönemi ve Ödeme Koşulları."
+ },
+ {
+  "doc": "netflix-tr",
+  "category": "no_refund",
+  "startsWith": "2.6. İptal."
+ },
+ {
+  "doc": "netflix-tr",
+  "category": "price_change",
+  "startsWith": "2.7. Ücret Değişiklikleri ve Abonelik Planı."
+ },
+ {
+  "doc": "netflix-tr",
+  "category": "liability_limitation",
+  "startsWith": "5. Garantiler ve Sorumluluğun Sınırlandırılması."
+ },
+ {
+  "doc": "netflix-tr",
+  "category": "arbitration_class_waiver",
+  "startsWith": "6. Toplu Davadan Feragat."
+ },
+ {
+  "doc": "netflix-tr",
+  "category": "jurisdiction_foreign",
+  "startsWith": "7.1. Geçerli Hukuk."
+ },
+ {
+  "doc": "netflix-tr",
+  "category": "broad_content_license",
+  "startsWith": "7.3. Geri Bildirim."
+ },
+ {
+  "doc": "netflix-tr",
+  "category": "unilateral_change",
+  "startsWith": "7.6. Bu Koşullarda Yapılacak Değişiklikler ve Hakların Devri."
+ },
+ {
+  "doc": "spotify-tr",
+  "category": "price_change",
+  "startsWith": "Spotify; düzenli abonelik ücretleri, Ön Ödeme Dönemi"
+ },
+ {
+  "doc": "spotify-tr",
+  "category": "auto_renewal",
+  "startsWith": "Aksi belirtilmedikçe (örneğin, Ön Ödemeli Süre için kaydolduysanız)"
+ },
+ {
+  "doc": "spotify-tr",
+  "category": "account_termination_at_will",
+  "startsWith": "Bu Şartlar kapsamında sahip olduğumuz diğer haklara ilaveten"
+ },
+ {
+  "doc": "spotify-tr",
+  "category": "unilateral_change",
+  "startsWith": "Hizmetler'i sürekli geliştirmeyi ve iyileştirmeyi amaçlıyoruz"
+ },
+ {
+  "doc": "spotify-tr",
+  "category": "unilateral_change",
+  "startsWith": "Bu Şartlar'da (buraya referans olarak dahil edilen diğer Spotify"
+ },
+ {
+  "doc": "spotify-tr",
+  "category": "broad_content_license",
+  "startsWith": "Hizmette yayınladığınızda Kullanıcı İçeriği'nin mülkiyetini"
+ },
+ {
+  "doc": "spotify-tr",
+  "category": "liability_limitation",
+  "startsWith": "Spotify Hizmeti'nde yaşadığınız herhangi bir sorunda ya da"
+ },
+ {
+  "doc": "spotify-tr",
+  "category": "liability_limitation",
+  "startsWith": "Spotify, yetkilileri, hissedarları, çalışanları, temsilcileri"
+ },
+ {
+  "doc": "spotify-tr",
+  "category": "liability_limitation",
+  "startsWith": "Spotify, Spotify Hizmetleri'ni makul özen ve beceriyle"
+ },
+ {
+  "doc": "spotify-tr",
+  "category": "jurisdiction_foreign",
+  "startsWith": "Ayrıca, Sözleşmeler ile (ve bunlar nedeniyle ya da bunlarla"
+ },
+ {
+  "doc": "spotify-tr",
+  "category": "arbitration_class_waiver",
+  "startsWith": "GEÇERLİ KANUNLARIN İZİN VERDİĞİ DURUMLARDA SİZ VE SPOTIFY"
+ },
+ {
+  "doc": "spotify-tr",
+  "category": "arbitration_class_waiver",
+  "startsWith": "Bu 6.3. maddenin yürütülebilir olduğu bir yargı bölgesinde"
+ },
+ {
+  "doc": "spotify-tr",
+  "category": "arbitration_class_waiver",
+  "startsWith": "Siz ve Spotify, bu Sözleşmeler ile veya Hizmet'in bir kullanıcısı olarak"
+ },
+ {
+  "doc": "spotify-tr",
+  "category": "no_refund",
+  "startsWith": "Spotify, resmi makamların ve diğer üçüncü tarafların eylemlerinden"
+ },
+ {
+  "doc": "google-en",
+  "category": "broad_content_license",
+  "startsWith": "This license is:worldwide, which means it’s valid anywhere in the world"
+ },
+ {
+  "doc": "google-en",
+  "category": "broad_content_license",
+  "startsWith": "using content you’ve shared publicly to promote the services."
+ },
+ {
+  "doc": "google-en",
+  "category": "tracking_profiling",
+  "startsWith": "to customize our services for you, such as providing recommendations and personalized search results"
+ },
+ {
+  "doc": "google-en",
+  "category": "liability_limitation",
+  "startsWith": "Except as stated in the For all users section above, Google won’t be responsible for the following"
+ },
+ {
+  "doc": "google-en",
+  "category": "liability_limitation",
+  "startsWith": "Except as stated in the For all users section above, Google’s total liability"
+ },
+ {
+  "doc": "google-en",
+  "category": "jurisdiction_foreign",
+  "startsWith": "California law will govern these terms and all disputes"
+ },
+ {
+  "doc": "google-en",
+  "category": "unilateral_change",
+  "startsWith": "We may update these terms and service-specific additional terms"
+ }
+]

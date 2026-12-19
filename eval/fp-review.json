@@ -1,0 +1,116 @@
+[
+ {
+  "doc": "slack-en",
+  "category": "jurisdiction_foreign",
+  "startsWith": "The courts located in the applicable venue",
+  "verdict": "false",
+  "why": "exclusive jurisdiction, but no foreign country named"
+ },
+ {
+  "doc": "slack-en",
+  "category": "jurisdiction_foreign",
+  "startsWith": "Each party hereby consents and submits",
+  "verdict": "false",
+  "why": "generic exclusive-jurisdiction sentence, nothing foreign"
+ },
+ {
+  "doc": "netflix-en",
+  "category": "auto_renewal",
+  "startsWith": "ption, you may need to do so through such third party",
+  "verdict": "arguably-valid",
+  "why": "mentions auto-renew via a third-party billing route"
+ },
+ {
+  "doc": "dropbox-en",
+  "category": "arbitration_class_waiver",
+  "startsWith": "relating to these Terms or the Services will be brought",
+  "verdict": "arguably-valid",
+  "why": "paragraph refers to the mandatory arbitration provisions"
+ },
+ {
+  "doc": "dropbox-en",
+  "category": "liability_limitation",
+  "startsWith": "ANY INDIRECT, SPECIAL, INCIDENTAL",
+  "verdict": "arguably-valid",
+  "why": "part of the liability exclusion list, a real limitation"
+ },
+ {
+  "doc": "dropbox-en",
+  "category": "unilateral_change",
+  "startsWith": "We may revise these Terms to better reflect",
+  "verdict": "arguably-valid",
+  "why": "start of the clause that lets Dropbox change the terms"
+ },
+ {
+  "doc": "dropbox-en",
+  "category": "jurisdiction_foreign",
+  "startsWith": "Either you or Dropbox may assert claims",
+  "verdict": "false",
+  "why": "describes a small-claims exception, not a restriction"
+ },
+ {
+  "doc": "netflix-tr",
+  "category": "auto_renewal",
+  "startsWith": "l etmek istiyorsanız bu işlemi söz konusu üçüncü taraf",
+  "verdict": "arguably-valid",
+  "why": "mentions auto-renew via a third-party billing route"
+ },
+ {
+  "doc": "netflix-tr",
+  "category": "account_termination_at_will",
+  "startsWith": "ri tamamen Netflix'in takdirine bağlı olarak",
+  "verdict": "arguably-valid",
+  "why": "Netflix may revoke an offer and put the account on hold at its discretion"
+ },
+ {
+  "doc": "spotify-tr",
+  "category": "arbitration_class_waiver",
+  "startsWith": "Kanun Seçimi, Zorunlu Tahkim ve Yargı Yeri",
+  "verdict": "false",
+  "why": "section heading only; the actual clause is another paragraph"
+ },
+ {
+  "doc": "spotify-tr",
+  "category": "arbitration_class_waiver",
+  "startsWith": "6.2 TOPLU DAVA FERAGATİ",
+  "verdict": "false",
+  "why": "section heading only; the actual clause is another paragraph"
+ },
+ {
+  "doc": "spotify-tr",
+  "category": "hard_to_cancel",
+  "startsWith": "tirmek, türev eserlerini oluşturmak ve dağıtmak",
+  "verdict": "false",
+  "why": "license grant paragraph; 'iptal'/'önce' matched by accident"
+ },
+ {
+  "doc": "spotify-tr",
+  "category": "jurisdiction_foreign",
+  "startsWith": "6.1 Geçerli Kanun / Yargı Yetkisi",
+  "verdict": "false",
+  "why": "section heading only"
+ },
+ {
+  "doc": "spotify-tr",
+  "category": "jurisdiction_foreign",
+  "startsWith": "Madde'de açıklanan münhasır yargı yetkisi",
+  "verdict": "arguably-valid",
+  "why": "user agrees to exclusive jurisdiction of foreign courts"
+ },
+ {
+  "doc": "google-en",
+  "category": "broad_content_license",
+  "startsWith": "royalty-free, which means there are no monetary fees",
+  "verdict": "arguably-valid",
+  "why": "part of the license the user grants to Google",
+  "nth": 0
+ },
+ {
+  "doc": "google-en",
+  "category": "broad_content_license",
+  "startsWith": "royalty-free, which means there are no monetary fees",
+  "verdict": "false",
+  "why": "this is the license Google gives the USER for its software",
+  "nth": 1
+ }
+]

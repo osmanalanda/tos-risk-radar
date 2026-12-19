@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>ToS Risk Radar – Ayarlar</title>
+<style>
+  body { font: 15px/1.5 system-ui, sans-serif; max-width: 560px; margin: 32px auto; padding: 0 16px; color: #14222e; }
+  label { display: block; margin: 14px 0 4px; font-weight: 600; }
+  input, select { width: 100%; padding: 9px 10px; border: 1px solid #c8d1d8; border-radius: 8px; font: inherit; }
+  button { margin-top: 18px; padding: 10px 20px; border: 0; border-radius: 8px; background: #0f766e; color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+  .note { background: #fff7ed; border: 1px solid #fed7aa; border-radius: 8px; padding: 10px 12px; font-size: .88rem; margin-top: 16px; }
+  #status { margin-top: 12px; color: #0f766e; min-height: 1.4em; }
+</style>
+</head>
+<body>
+<h1>ToS Risk Radar</h1>
+<p>Kendi LLM anahtarınızı girin. Anahtar yalnızca bu tarayıcıda saklanır ve web sayfalarına hiç verilmez.</p>
+<label for="provider">Sağlayıcı</label>
+<select id="provider">
+  <option value="anthropic">Anthropic (Claude)</option>
+  <option value="openai">OpenAI uyumlu</option>
+</select>
+<label for="key">API anahtarı</label>
+<input id="key" type="password" autocomplete="off" placeholder="sk-...">
+<label for="model">Model (boşsa varsayılan)</label>
+<input id="model" type="text" placeholder="claude-sonnet-5-5">
+<label for="base">Özel uç nokta (isteğe bağlı)</label>
+<input id="base" type="text" placeholder="https://api.anthropic.com">
+<button id="save">Kaydet</button>
+<div id="status" role="status"></div>
+<div class="note">
+  Analiz ettiğiniz sayfanın <b>görünür metni</b>, seçtiğiniz sağlayıcıya gönderilir. Sayfadaki gizli metin gönderilmez.
+  Anahtar girmezseniz yalnızca yerel, kural tabanlı tarama çalışır.<br><br>
+  <b>Bu uygulama hukuki tavsiye vermez.</b>
+</div>
+<script src="options.js"></script>
+</body>
+</html>

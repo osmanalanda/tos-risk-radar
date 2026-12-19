@@ -1,0 +1,197 @@
+{
+ "mode": "rules-only (no LLM)",
+ "tot": {
+  "labels": 54,
+  "caught": 41,
+  "findings": 66,
+  "correct": 50,
+  "fa": 16,
+  "faValid": 8,
+  "faFalse": 8,
+  "faUnreviewed": 0
+ },
+ "held": {
+  "labels": 7,
+  "caught": 3,
+  "findings": 5,
+  "correct": 3
+ },
+ "rows": [
+  {
+   "id": "slack-en",
+   "lang": "en",
+   "chars": 13196,
+   "labels": 4,
+   "caught": 3,
+   "missed": 1,
+   "findings": 6,
+   "correct": 4,
+   "falseAlarms": 2,
+   "faValid": 0,
+   "faFalse": 2,
+   "faUn": 0,
+   "score": 21,
+   "level": "Düşük",
+   "mode": "rules-only",
+   "rejected": 0
+  },
+  {
+   "id": "netflix-en",
+   "lang": "en",
+   "chars": 22182,
+   "labels": 8,
+   "caught": 8,
+   "missed": 0,
+   "findings": 12,
+   "correct": 11,
+   "falseAlarms": 1,
+   "faValid": 1,
+   "faFalse": 0,
+   "faUn": 0,
+   "score": 100,
+   "level": "Çok yüksek",
+   "mode": "rules-only",
+   "rejected": 0
+  },
+  {
+   "id": "dropbox-en",
+   "lang": "en",
+   "chars": 25351,
+   "labels": 13,
+   "caught": 9,
+   "missed": 4,
+   "findings": 14,
+   "correct": 10,
+   "falseAlarms": 4,
+   "faValid": 3,
+   "faFalse": 1,
+   "faUn": 0,
+   "score": 86,
+   "level": "Çok yüksek",
+   "mode": "rules-only",
+   "rejected": 0
+  },
+  {
+   "id": "netflix-tr",
+   "lang": "tr",
+   "chars": 24426,
+   "labels": 8,
+   "caught": 8,
+   "missed": 0,
+   "findings": 12,
+   "correct": 10,
+   "falseAlarms": 2,
+   "faValid": 2,
+   "faFalse": 0,
+   "faUn": 0,
+   "score": 100,
+   "level": "Çok yüksek",
+   "mode": "rules-only",
+   "rejected": 0
+  },
+  {
+   "id": "spotify-tr",
+   "lang": "tr",
+   "chars": 45733,
+   "labels": 14,
+   "caught": 10,
+   "missed": 4,
+   "findings": 17,
+   "correct": 12,
+   "falseAlarms": 5,
+   "faValid": 1,
+   "faFalse": 4,
+   "faUn": 0,
+   "score": 100,
+   "level": "Çok yüksek",
+   "mode": "rules-only",
+   "rejected": 0
+  },
+  {
+   "id": "google-en",
+   "lang": "en",
+   "chars": 29914,
+   "labels": 7,
+   "caught": 3,
+   "missed": 4,
+   "findings": 5,
+   "correct": 3,
+   "falseAlarms": 2,
+   "faValid": 1,
+   "faFalse": 1,
+   "faUn": 0,
+   "score": 39,
+   "level": "Orta",
+   "mode": "rules-only",
+   "rejected": 0
+  }
+ ],
+ "perCat": {
+  "liability_limitation": {
+   "labels": 13,
+   "caught": 9,
+   "findings": 14,
+   "correct": 13
+  },
+  "unilateral_change": {
+   "labels": 7,
+   "caught": 5,
+   "findings": 7,
+   "correct": 6
+  },
+  "jurisdiction_foreign": {
+   "labels": 5,
+   "caught": 5,
+   "findings": 11,
+   "correct": 6
+  },
+  "auto_renewal": {
+   "labels": 4,
+   "caught": 4,
+   "findings": 8,
+   "correct": 6
+  },
+  "no_refund": {
+   "labels": 5,
+   "caught": 5,
+   "findings": 5,
+   "correct": 5
+  },
+  "price_change": {
+   "labels": 4,
+   "caught": 4,
+   "findings": 4,
+   "correct": 4
+  },
+  "arbitration_class_waiver": {
+   "labels": 8,
+   "caught": 5,
+   "findings": 9,
+   "correct": 6
+  },
+  "broad_content_license": {
+   "labels": 5,
+   "caught": 3,
+   "findings": 5,
+   "correct": 3
+  },
+  "account_termination_at_will": {
+   "labels": 2,
+   "caught": 1,
+   "findings": 2,
+   "correct": 1
+  },
+  "hard_to_cancel": {
+   "labels": 0,
+   "caught": 0,
+   "findings": 1,
+   "correct": 0
+  },
+  "tracking_profiling": {
+   "labels": 1,
+   "caught": 0,
+   "findings": 0,
+   "correct": 0
+  }
+ }
+}

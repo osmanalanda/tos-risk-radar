@@ -1,0 +1,15 @@
+{
+  "name": "tos-risk-radar",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Chrome extension that turns Terms of Service / privacy text into a verifiable risk report",
+  "scripts": {
+    "test": "node --test test/",
+    "eval": "node eval/run-eval.js",
+    "eval:fetch": "node eval/fetch-corpus.js",
+    "e2e": "cypress run --browser chrome --spec e2e/cypress/e2e/demo.cy.js"
+  },
+  "devDependencies": {
+    "cypress": "^16.6.0"
+  }
+}
